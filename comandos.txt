@@ -8,3 +8,6 @@ git add
 git commit -m "backup"
 #Cargar cambios al repositorio 
 git push origin main
+source .venv/bin/activate
+python3 -m venv .venv
+pip3 install -r requirements.txt
